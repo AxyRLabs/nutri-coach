@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#4a7c59"/>
+  <!-- Leaf / plant -->
+  <path d="M256 140 C220 160 180 210 190 270 C200 330 240 360 256 370 C272 360 312 330 322 270 C332 210 292 160 256 140Z" fill="#faf8f5" opacity="0.95"/>
+  <!-- Stem -->
+  <rect x="249" y="340" width="14" height="80" rx="7" fill="#faf8f5" opacity="0.9"/>
+  <!-- Terra accent dot -->
+  <circle cx="340" cy="180" r="28" fill="#c96d3a"/>
+  <path d="M330 180 L340 165 L350 180 L340 195Z" fill="#faf8f5"/>
+</svg>

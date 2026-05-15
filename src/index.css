@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-50: #f4f7f4;
+  --color-sage-100: #e6ede6;
+  --color-sage-200: #ccdacc;
+  --color-sage-300: #a5bfa5;
+  --color-sage-400: #779d77;
+  --color-sage-500: #4a7c59;
+  --color-sage-600: #3a6347;
+  --color-sage-700: #2e4f38;
+  --color-sage-800: #263f2d;
+  --color-sage-900: #1f3325;
+
+  --color-terra-50: #fdf5f0;
+  --color-terra-100: #fae8db;
+  --color-terra-200: #f5cfb6;
+  --color-terra-300: #eeae88;
+  --color-terra-400: #e58858;
+  --color-terra-500: #c96d3a;
+  --color-terra-600: #a8552c;
+  --color-terra-700: #864226;
+  --color-terra-800: #6b3420;
+  --color-terra-900: #572b1c;
+
+  --color-cream-50: #fefcf8;
+  --color-cream-100: #faf8f5;
+  --color-cream-200: #f5f0e8;
+  --color-cream-300: #ede5d5;
+  --color-cream-400: #ddd3be;
+  --color-cream-500: #c8b99e;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  background-color: #faf8f5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+@keyframes stepIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes stepInBack {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.step-enter        { animation: stepIn     0.25s ease-out both; }
+.step-enter-back   { animation: stepInBack 0.25s ease-out both; }
+
+/* iOS safe area for bottom tab bar */
+.safe-area-bottom {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
